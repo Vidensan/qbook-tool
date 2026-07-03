@@ -1,0 +1,15 @@
+{
+  "name": "qbook-tool",
+  "version": "1.0.0",
+  "description": "CLI tool to encrypt/decrypt .qbook files used by Socratopia",
+  "main": "lib/crypto.js",
+  "bin": {
+    "qbook": "./cli.js"
+  },
+  "scripts": {
+    "encrypt": "node cli.js encrypt",
+    "decrypt": "node cli.js decrypt"
+  },
+  "dependencies": {},
+  "license": "MIT"
+}
